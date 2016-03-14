@@ -1,4 +1,4 @@
-#Welcome to the JS_Math_Extension wiki!
+##Welcome to the JS_Math_Extension wiki!
 
 
 #News
